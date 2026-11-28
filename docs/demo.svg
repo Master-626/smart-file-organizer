@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1142" viewBox="0 0 760 1142" role="img" aria-labelledby="title desc">
+<title id="title">smart-file-organizer: preview, organize, undo</title>
+<desc id="desc">Actual CLI output: a dry-run preview of sorting five files by type, the real run with an undo manifest, and the undo.</desc>
+<rect width="760" height="1142" rx="16" fill="#0f172a"/>
+<text x="28" y="36" fill="#94a3b8" font-family="sans-serif" font-size="16">SMART-FILE-ORGANIZER: PREVIEW, ORGANIZE, UNDO</text>
+<path d="M28 53 H732" stroke="#334155"/>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" xml:space="preserve">
+<text x="28" y="80" fill="#7dd3fc">$ organize Downloads --by type --dry-run --verbose</text>
+<text x="28" y="103" fill="#e2e8f0">📁 Smart File Organizer v1.1.0</text>
+<text x="28" y="126" fill="#e2e8f0">📂 Target: ~/demo/Downloads</text>
+<text x="28" y="149" fill="#e2e8f0">🔧 Method: by type</text>
+<text x="28" y="172" fill="#e2e8f0">👀 Dry run mode - no files will be moved</text>
+<text x="28" y="195" fill="#e2e8f0"></text>
+<text x="28" y="218" fill="#e2e8f0">Found 5 files to organize:</text>
+<text x="28" y="241" fill="#e2e8f0"></text>
+<text x="28" y="264" fill="#e2e8f0">  backup.zip  →  Archives/backup.zip</text>
+<text x="28" y="287" fill="#e2e8f0">  notes.txt  →  Documents/notes.txt</text>
+<text x="28" y="310" fill="#e2e8f0">  photo.jpg  →  Images/photo.jpg</text>
+<text x="28" y="333" fill="#e2e8f0">  report.pdf  →  Documents/report.pdf</text>
+<text x="28" y="356" fill="#e2e8f0">  song.mp3  →  Audio/song.mp3</text>
+<text x="28" y="379" fill="#e2e8f0"></text>
+<text x="28" y="402" fill="#e2e8f0">👀 Dry run complete. 5 files would be organized.</text>
+<text x="28" y="425" fill="#e2e8f0">   Run without --dry-run to apply changes.</text>
+<text x="28" y="448" fill="#e2e8f0"></text>
+<text x="28" y="471" fill="#7dd3fc">$ organize Downloads --by type --manifest moves.jsonl</text>
+<text x="28" y="494" fill="#e2e8f0">📁 Smart File Organizer v1.1.0</text>
+<text x="28" y="517" fill="#e2e8f0">📂 Target: ~/demo/Downloads</text>
+<text x="28" y="540" fill="#e2e8f0">🔧 Method: by type</text>
+<text x="28" y="563" fill="#e2e8f0"></text>
+<text x="28" y="586" fill="#e2e8f0">Found 5 files to organize:</text>
+<text x="28" y="609" fill="#e2e8f0"></text>
+<text x="28" y="632" fill="#e2e8f0">  backup.zip  →  Archives/</text>
+<text x="28" y="655" fill="#e2e8f0">  notes.txt  →  Documents/</text>
+<text x="28" y="678" fill="#e2e8f0">  photo.jpg  →  Images/</text>
+<text x="28" y="701" fill="#e2e8f0">  report.pdf  →  Documents/</text>
+<text x="28" y="724" fill="#e2e8f0">  song.mp3  →  Audio/</text>
+<text x="28" y="747" fill="#e2e8f0"></text>
+<text x="28" y="770" fill="#86efac">✅ Done! 5 files organized successfully.</text>
+<text x="28" y="793" fill="#e2e8f0">📝 Manifest: ~/demo/moves.jsonl</text>
+<text x="28" y="816" fill="#e2e8f0"></text>
+<text x="28" y="839" fill="#7dd3fc">$ organize --undo moves.jsonl</text>
+<text x="28" y="862" fill="#e2e8f0">📁 Smart File Organizer v1.1.0</text>
+<text x="28" y="885" fill="#e2e8f0">↩️  Undo manifest: ~/demo/moves.jsonl</text>
+<text x="28" y="908" fill="#e2e8f0"></text>
+<text x="28" y="931" fill="#e2e8f0">Found 5 files to move back:</text>
+<text x="28" y="954" fill="#e2e8f0"></text>
+<text x="28" y="977" fill="#e2e8f0">  song.mp3  →  ~/demo/Downloads/</text>
+<text x="28" y="1000" fill="#e2e8f0">  report.pdf  →  ~/demo/Downloads/</text>
+<text x="28" y="1023" fill="#e2e8f0">  photo.jpg  →  ~/demo/Downloads/</text>
+<text x="28" y="1046" fill="#e2e8f0">  notes.txt  →  ~/demo/Downloads/</text>
+<text x="28" y="1069" fill="#e2e8f0">  backup.zip  →  ~/demo/Downloads/</text>
+<text x="28" y="1092" fill="#e2e8f0"></text>
+<text x="28" y="1115" fill="#86efac">✅ Done! 5 files restored.</text>
+</g>
+</svg>

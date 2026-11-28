@@ -1,0 +1,46 @@
+$ organize Downloads --by type --dry-run --verbose
+📁 Smart File Organizer v1.1.0
+📂 Target: ~/demo/Downloads
+🔧 Method: by type
+👀 Dry run mode - no files will be moved
+
+Found 5 files to organize:
+
+  backup.zip  →  Archives/backup.zip
+  notes.txt  →  Documents/notes.txt
+  photo.jpg  →  Images/photo.jpg
+  report.pdf  →  Documents/report.pdf
+  song.mp3  →  Audio/song.mp3
+
+👀 Dry run complete. 5 files would be organized.
+   Run without --dry-run to apply changes.
+
+$ organize Downloads --by type --manifest moves.jsonl
+📁 Smart File Organizer v1.1.0
+📂 Target: ~/demo/Downloads
+🔧 Method: by type
+
+Found 5 files to organize:
+
+  backup.zip  →  Archives/
+  notes.txt  →  Documents/
+  photo.jpg  →  Images/
+  report.pdf  →  Documents/
+  song.mp3  →  Audio/
+
+✅ Done! 5 files organized successfully.
+📝 Manifest: ~/demo/moves.jsonl
+
+$ organize --undo moves.jsonl
+📁 Smart File Organizer v1.1.0
+↩️  Undo manifest: ~/demo/moves.jsonl
+
+Found 5 files to move back:
+
+  song.mp3  →  ~/demo/Downloads/
+  report.pdf  →  ~/demo/Downloads/
+  photo.jpg  →  ~/demo/Downloads/
+  notes.txt  →  ~/demo/Downloads/
+  backup.zip  →  ~/demo/Downloads/
+
+✅ Done! 5 files restored.
