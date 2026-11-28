@@ -1,5 +1,33 @@
 # Smart File Organizer
 
+[![CI](https://github.com/Master-626/smart-file-organizer/actions/workflows/tests.yml/badge.svg)](https://github.com/Master-626/smart-file-organizer/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+
+**Tidy a messy folder with one command, and undo it if you don't like the result.**
+
+`organize` moves the files in a folder (your Downloads, say) into subfolders by **type** (Documents, Images, Audio, ...), **date** (`2026/11/`) or **size**. Look at the plan first with `--dry-run`; add `--manifest` and `--undo` puts everything back. It never overwrites an existing file: name clashes get `_1`, `_2`, and so on.
+
+![Real output of organize: a dry-run preview of five files, the real run with a manifest, then the undo.](docs/demo.svg)
+
+<sub>Real output from a sample folder, produced by [`docs/generate_demo.py`](docs/generate_demo.py). Undo moves the files back and leaves the empty category folders in place.</sub>
+
+## Quick start
+
+Python 3.8+ and [Click](https://click.palletsprojects.com/). Install from source (no PyPI release):
+
+```bash
+git clone https://github.com/Master-626/smart-file-organizer.git
+cd smart-file-organizer
+python -m pip install .
+
+organize ~/Downloads --by type --dry-run --verbose              # 1. preview, nothing moves
+organize ~/Downloads --by type --manifest ~/downloads-moves.jsonl  # 2. apply, and record the moves
+organize --undo ~/downloads-moves.jsonl                          # 3. changed your mind? move them back
+```
+
+Try it on a disposable folder first. More options, safety notes and the Python API are below.
+
 ## 中文简介
 
 这是一个小型 Python 命令行工具，用来把杂乱文件夹里的文件按**类型**、**修改日期**或**大小**移动到子文件夹。请先用 `--dry-run` 预览。移动不是事务：中途失败时，已经完成的移动会保留。加上 `--manifest` 会把实际移动写成清单，之后可以用 `--undo` 移回原处。需要 Python 3.8 或更新版本。
